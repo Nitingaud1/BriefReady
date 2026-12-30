@@ -1,0 +1,6 @@
+cfb648a  2026-12-28T15:46:31Z  Codex (AI-assisted build)  Define Round 2 scope and disclose prior exploration
+c930478  2026-12-28T15:47:47Z  Codex (AI-assisted build)  Extract source spans, classify clauses and isolate content dates from launch
+f265632  2026-12-28T15:51:30Z  Codex (AI-assisted build)  Build review filters, linked evidence, editable drafts, questions and local export
+fd88c9a  2026-12-28T15:51:53Z  Codex (AI-assisted build)  Protect optional clauses, prioritise conflicting dates and add 20 regression checks
+5afaa6e  2026-12-28T15:52:27Z  Codex (AI-assisted build)  Document live workflow, QA, limitations and private review instructions
+3a4c566  2026-12-30T15:47:20Z  Codex (AI-assisted build)  Link live Round 2 build and remove private handoff instructions

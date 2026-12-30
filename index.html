@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Review a client message, check scope against its source and prepare an editable project brief.">
+<title>BriefReady — Project workspace</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><nav><div class="brand"><svg viewBox="0 0 38 38" role="img" aria-label="BriefReady logo"><rect width="38" height="38" rx="11" fill="#154e41"/><path d="M11 8h11l6 6v16H11Z" fill="#fff"/><path d="M22 8v7h6" fill="#9ed8b5"/><path d="m15 22 3 3 6-7" stroke="#154e41" stroke-width="2.5" fill="none"/></svg>BriefReady</div><div class="actions"><button id="help" data-i="help">How it works</button><span class="divider"></span><button id="reset" class="line" data-i="plus">New request</button></div></nav></header>
+<main>
+<div class="hero">
+<div><h1>Project workspace</h1><p>Review the request, clarify the gaps and prepare your brief.</p></div>
+<svg class="art" viewBox="0 0 300 108" aria-hidden="true">
+<defs><pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path stroke="#437964" stroke-width="1" d="M0 0v6"/></pattern></defs>
+<circle cx="196" cy="48" r="33" fill="#f6cd68"/><path fill="#d1e6d6" d="M15 94Q40 85 59 71L87 49Q95 43 105 52L157 88 197 61Q212 53 227 65L281 94Z"/>
+<path fill="#7bad94" d="M63 94 135 35q4-4 9 0l48 42 24-12 62 29Z"/>
+<path fill="url(#hatch)" d="m139 34 65 60h-94Z"/>
+<path fill="#235b4c" d="m99 94 40-60-8 31 38 29Zm82 0q35-21 57-16t50 16Z"/>
+<path d="M139 33V8M12 94h278M48 42q6-4 11 1 4-8 12-5M18 55q4-3 8 1 3-6 9-4M228 41h40m-27-6h16" stroke="#164e40" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<path d="M140 8q7-4 16 0t15 0v15q-8 4-15 0t-16 0Z" fill="#19614b"/>
+</svg></div>
+<div class="workspace">
+<section class="panel source">
+<div class="bar"><h2 data-i="message">Client request</h2><label class="select"><select id="examples" aria-label="Load example"><option value="">Examples</option><option>Bakery website</option><option>Quick request</option><option>Conflicting dates</option><option>Empty request</option></select></label></div>
+<div class="pad">
+<div class="row mini"><span id="sample">Example request</span><button id="clear">Clear</button></div>
+<textarea id="raw" aria-label="Client request" placeholder="Paste a project request from a chat or email…" maxlength="20000" spellcheck="false"></textarea>
+<div class="row under"><small id="length"></small><small>Ctrl + Enter</small></div>
+<button class="primary" id="review" data-i="scan">Review request</button>
+<div class="privacy" data-i="lock">Processed in this tab. No server storage.</div>
+</div></section>
+<section class="panel results">
+<div class="tabs" role="group" aria-label="Workspace views"><button data-tab="0" data-i="list">Review</button><button data-tab="1" data-i="doc">Draft brief</button><button data-tab="2" data-i="ask">Questions</button></div>
+<div id="content"></div>
+</section></div>
+<footer><span>BriefReady &nbsp; / &nbsp; Team Gaud</span><button id="about">Privacy &amp; limitations</button></footer>
+</main>
+<dialog><div class="row"><h2 id="title"></h2><button id="close" aria-label="Close">✕</button></div><div id="detail"></div></dialog><div id="notice" role="status" hidden></div>
+<script src="engine.js"></script><script src="view.js"></script></body></html>

@@ -1,0 +1,21 @@
+PASS Build a modern website quickly.
+PASS Build a website but do not include payments.
+PASS We will provide photos by March 1.
+PASS Launch by June 1. Launch by July 1.
+PASS Maybe add a blog.
+PASS Create a logo.
+PASS Add a contact form.
+PASS Build a 5-page website with a contact form.
+PASS Launch by May 15.
+PASS Our budget is $2,500.
+PASS Use WordPress.
+PASS A simple app. No login.
+PASS Build a portal. We may need payments.
+PASS We’ll send photos by 12 May. Launch ASAP.
+PASS A website with a booking form.
+PASS Done when all tests pass.
+PASS Create a poster. Budget ₹800.
+PASS Login is optional. Checkout is not required.
+PASS Build a dashboard. Add search. No payments.
+PASS Build a website. We will supply content by Monday. Launch by Friday.
+20/20 scenarios passed. 37 exact source spans checked.
